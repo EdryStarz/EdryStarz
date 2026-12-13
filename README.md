@@ -18,7 +18,7 @@ Open to remote AI-assisted development, prototyping and automation roles.
 
 - I turn repetitive workflows into focused desktop and web tools.
 - I enjoy local-first software that keeps processing and user data on the device.
-- My projects span Windows utilities, video automation and Telegram Mini Apps.
+- My projects span Windows utilities, video automation, Telegram Mini Apps and a published Roblox game.
 - I care about clear interfaces, reproducible builds and safe defaults.
 
 ## Featured projects
@@ -34,6 +34,7 @@ Open to remote AI-assisted development, prototyping and automation roles.
 | [FlyStream Lab](https://github.com/EdryStarz/FlyStream) | Experimental 3D virtual fly streamer with shared control/OBS views, moderated chat, polls and video-only clip export. Local checks are documented; clean-install CI currently fails on missing Node.js type declarations. | TypeScript, React, Three.js, Node.js, Vite | Prototype |
 | [Ashen Oath](https://github.com/EdryStarz/ashen-oath) | Offline Android habit planner with pixel-art battles, hero progression and JSON save backups. [Signed APK 0.7.2](https://github.com/EdryStarz/ashen-oath/releases/tag/v0.7.2) available; physical-device performance not profiled. | Godot, GDScript, Android | Prototype · APK released |
 | [Drosophila](https://edrystarz.github.io/drosophila-game/) | Android virtual pet and retro arcade. [APK 0.15.1](https://github.com/EdryStarz/drosophila-game/releases/tag/v0.15.1) and game materials are public; application source remains private. | Android, Kotlin | Prototype · APK released |
+| [Monster Orders!](https://edrystarz.github.io/monster-orders/) | Public Roblox game in a cartoon factory: send food down physical conveyors to fill monster orders, discover 24 monster-and-food reactions and spend coins on Workshop upgrades. Server-side economy and saved progress. [Play on Roblox](https://www.roblox.com/games/87441455856256/MONSTER-ORDERS) · [gameplay trailer](https://edrystarz.github.io/artem-pronin-portfolio-public/editor/#monster-orders). | Roblox Studio, Luau | Published · Roblox, ages 16+ |
 | [CareerPilot Local](https://github.com/EdryStarz/careerpilot-local) | CV-based discovery with local Ollama inference, a private Telegram bot and opt-in supported applications. Public preview extending [fikstt2/hh-ai-agent](https://github.com/fikstt2/hh-ai-agent); human review remains necessary for unsupported forms. | Python, Playwright, Ollama, Telegram | In Development · Public preview |
 | [CrimeWeb RSS Collector](https://github.com/EdryStarz/crimeweb-europe-collector) | Scheduled RSS transport with regional queue balancing, bounded retries and aggregate reporting. Requires a private server; the map, database and classifier are not included. Recent Actions runs succeeded. | Node.js, JavaScript, RSS, GitHub Actions | In Development |
 | [Windows Counter](https://github.com/EdryStarz/windows-counter) | Compact desktop counter with keyboard controls and atomic persistence of its value between sessions. | Python, Tkinter | Prototype |
@@ -53,6 +54,7 @@ Additional creative work: [design](https://edrystarz.github.io/artem-pronin-port
   <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
   <img alt="FFmpeg" src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white">
+  <img alt="Roblox Luau" src="https://img.shields.io/badge/Roblox_Luau-00A2FF?style=flat-square&logo=roblox&logoColor=white">
   <img alt="Telegram" src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white">
 </p>
 
